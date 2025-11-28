@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aesthetic School Workspace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-linear-to-br from-indigo-100 via-white to-sky-100 min-h-screen"
+  >
+    <!-- Navbar -->
+    <nav
+      class="bg-white/70 backdrop-blur-md border-b border-white/40 sticky top-0 z-50"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <h1 class="text-xl font-semibold text-slate-800">TugasKu</h1>
+
+        <ul class="hidden md:flex-col items-center gap-6 text-slate-600">
+          <li class="hover:text-indigo-600 cursor-pointer">Beranda</li>
+          <li class="hover:text-indigo-600 cursor-pointer">Kelas</li>
+          <li class="hover:text-indigo-600 cursor-pointer">Tugas</li>
+          <li class="hover:text-indigo-600 cursor-pointer">Catatan</li>
+        </ul>
+
+        <button id="menuBtn" class="px-3 py-2 rounded-lg bg-indigo-500 text-white">
+          ☰
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-6 py-20 text-center">
+      <h2 class="text-4xl font-bold text-slate-800 mb-4">
+        Workspace Sekolahmu Dalam Satu Tempat
+      </h2>
+      <p class="text-slate-600 max-w-xl mx-auto mb-8">
+        Catatan, tugas, materi kelas, dan segala kebutuhan belajarmu digabung
+        jadi satu dashboard yang rapi dan cantik.
+      </p>
+      <button class="mt-12">
+        <a
+          class="px-6 py-3 bg-indigo-500 hover:bg-indigo-600 text-white rounded-xl shadow-md"
+          href="/src/src/index.html"
+          >Mulai Sekarang</a
+        >
+      </button>
+    </section>
+
+    <!-- Features -->
+    <section class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-6 py-10">
+      <div
+        class="p-6 bg-white/70 backdrop-blur rounded-2xl shadow border border-white/40"
+      >
+        <h3 class="text-lg font-semibold text-slate-800 mb-2">
+          📚 Kelas Digital
+        </h3>
+        <p class="text-slate-600 text-sm">
+          Gabung ke kelas, lihat materi, dan cek pengumuman terbaru.
+        </p>
+      </div>
+
+      <div
+        class="p-6 bg-white/70 backdrop-blur rounded-2xl shadow border border-white/40"
+      >
+        <h3 class="text-lg font-semibold text-slate-800 mb-2">
+          📝 Catatan Mirip Notion
+        </h3>
+        <p class="text-slate-600 text-sm">
+          Tulis, rapikan, dan atur catatanmu dengan tampilan minimalis.
+        </p>
+      </div>
+
+      <div
+        class="p-6 bg-white/70 backdrop-blur rounded-2xl shadow border border-white/40"
+      >
+        <h3 class="text-lg font-semibold text-slate-800 mb-2">📌 To‑Do List</h3>
+        <p class="text-slate-600 text-sm">
+          Kelola tugas dan deadline sekolah biar ga keteteran.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+      <h3 class="text-2xl font-bold text-slate-800 mb-6 text-center">
+        Dashboard Preview
+      </h3>
+
+      <div
+        class="bg-white/80 backdrop-blur-xl rounded-3xl shadow-xl p-6 border border-white/40 grid md:grid-cols-3 gap-6"
+      >
+        <div class="p-5 bg-slate-50 rounded-2xl shadow-sm">
+          <h4 class="font-semibold text-slate-800 mb-2">Jadwal Hari Ini</h4>
+          <ul class="text-slate-600 text-sm space-y-1">
+            <li>• Matematika - 08:00</li>
+            <li>• IPA - 10:00</li>
+            <li>• Bahasa Inggris - 13:00</li>
+          </ul>
+        </div>
+
+        <div class="p-5 bg-slate-50 rounded-2xl shadow-sm">
+          <h4 class="font-semibold text-slate-800 mb-2">Tugas Mendekat</h4>
+          <ul class="text-slate-600 text-sm space-y-1">
+            <li>• Essay PPKN - Besok</li>
+            <li>• Laporan IPA - 2 Hari Lagi</li>
+          </ul>
+        </div>
+
+        <div class="p-5 bg-slate-50 rounded-2xl shadow-sm">
+          <h4 class="font-semibold text-slate-800 mb-2">Catatan Terbaru</h4>
+          <p class="text-slate-600 text-sm">
+            Ringkasan materi Sistem Pencernaan...
+            <span class="text-indigo-600 cursor-pointer">baca</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center text-slate-500 text-sm py-6">
+      © 2025 TugasKu
+    </footer>
+  </body>
+</html>
